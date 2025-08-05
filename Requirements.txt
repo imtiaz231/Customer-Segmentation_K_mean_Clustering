@@ -1,0 +1,14 @@
+Requirements
+Python 3.6+
+
+pandas
+
+numpy
+
+matplotlib
+
+seaborn
+
+scikit-learn
+
+kneed (for elbow detection)
