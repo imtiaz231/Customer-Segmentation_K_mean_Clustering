@@ -25,6 +25,7 @@ The goal is to segment mall customers into meaningful groups based on income, ag
 ---
 
 **Features**
+
 Data preprocessing and exploration
 
 Optimal cluster determination using Elbow Method and Silhouette Analysis
@@ -39,6 +40,7 @@ Cluster analysis and business insights
 
 ---
 **Results**
+
 The analysis identifies 5 distinct customer segments:
 
 High Income, Low Spending - Wealthy but cautious spenders
@@ -48,6 +50,7 @@ High Income, High Spending - Ideal target customers
 Medium Income, Medium Spending - Average customers
 
 Low Income, High Spending - Carefree spenders
-
 Low Income, Low Spending - Budget-conscious customers
+
+
 ---
